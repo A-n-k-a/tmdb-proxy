@@ -3,3 +3,17 @@ compatibility_date = "2026-12-12"
 
 [cache]
 enabled = true
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+redact_query_string = true
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
+[observability.issue_detection]
+enabled = true
